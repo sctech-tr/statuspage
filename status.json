@@ -2,16 +2,16 @@
   {
     "url": "https://example.com",
     "status": "up",
-    "timestamp": "2026-12-20T15:46:55.526453"
+    "timestamp": "2026-12-20T19:38:12.950994"
   },
   {
     "url": "https://example.org",
     "status": "up",
-    "timestamp": "2026-12-20T15:46:55.574970"
+    "timestamp": "2026-12-20T19:38:13.054205"
   },
   {
     "url": "https://nonexistenttest.sctech.mooo.com",
     "status": "down",
-    "timestamp": "2026-12-20T15:46:55.644623"
+    "timestamp": "2026-12-20T19:38:13.138903"
   }
 ]
